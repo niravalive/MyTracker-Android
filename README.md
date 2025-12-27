@@ -1,4 +1,4 @@
-# 🛡️ MyTracker - Stealth Digital Wellbeing & Focus Guard
+# MyTracker - Stealth Digital Wellbeing & Focus Guard
 
 > **v2.0 | Stealth Edition | Liquid Black UI**
 
@@ -6,39 +6,39 @@
 
 ---
 
-## 📱 Screenshots (Add your screenshots here)
+## Screenshots (Add your screenshots here)
 | Dashboard (Stealth) | Control Center | Focus Action |
 |:---:|:---:|:---:|
 | ![Home](LINK_TO_IMAGE_1) | ![Control](LINK_TO_IMAGE_2) | ![Action](LINK_TO_IMAGE_3) |
 
 ---
 
-## 🔥 Key Features
+## Key Features
 
-### 1. 🌑 Stealth Dashboard (Liquid Black UI)
+### 1. Stealth Dashboard (Liquid Black UI)
 - Designed with a **futuristic, dark-matter aesthetic** to reduce eye strain and look professional.
 - **Glassmorphism & Matte Finish** UI elements for a premium feel.
 - **Visual Usage Bars** replaced with a clean, unified list view.
 
-### 2. 🎯 3-Stage Focus Control
+### 2. 3-Stage Focus Control
 Unlike simple blockers, MyTracker offers a granular **3-Step Slider Mechanism**:
-- **⚪ Allow (Left):** Unrestricted access.
-- **🟡 Warn (Middle):** Gentle nudges to discourage usage.
-- **🔴 Block (Right):** Strict lockout mode for maximum focus.
+- **Allow (Left):** Unrestricted access.
+- **Warn (Middle):** Gentle nudges to discourage usage.
+- **Block (Right):** Strict lockout mode for maximum focus.
 
-### 3. 🔋 Smart Battery Guardian
+### 3. Smart Battery Guardian
 - Monitors battery levels in real-time using **Background Services**.
 - Triggers a **Custom Alarm** when the battery hits a user-defined limit (e.g., 90%) to prevent overcharging.
 - Works even when the app is killed (Service Persistence).
 
-### 4. 📊 Precision Usage Analytics
+### 4. Precision Usage Analytics
 - Uses `UsageStatsManager` to retrieve **accurate app time data**.
 - Sorts apps intelligently based on daily usage.
 - Real-time refresh logic with optimized performance.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 - **Language:** Kotlin (100%)
 - **Architecture:** MVVM (Model-View-ViewModel) pattern support.
@@ -54,7 +54,7 @@ Unlike simple blockers, MyTracker offers a granular **3-Step Slider Mechanism**:
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repo:
    ```bash
